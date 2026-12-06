@@ -27,6 +27,17 @@
 | T-011 | Energia | Estado de bateria e carregamento reportados |
 | T-012 | Estabilidade | Ciclos repetidos sem travamento ou corrupção |
 
+## Cobertura de requisitos
+
+| Testes | Requisitos principais |
+|---|---|
+| T-001 a T-006 | FR-001 a FR-005 |
+| T-007 | FR-006 e FR-009 |
+| T-008 | FR-007 |
+| T-009 | FR-008 |
+| T-010, T-011 | requisitos pendentes de hardware e software |
+| T-012 | FR-010 a FR-011 e NFR-003, NFR-010 |
+
 ## Registro de falhas
 
 Cada falha deve conter:

@@ -1,5 +1,7 @@
 # Diário de engenharia reversa
 
+As entradas abaixo distinguem resultados observados do firmware alternativo de decisões e atividades futuras. Nenhuma entrada representa automaticamente compatibilidade com o kernel ou o userspace do DiscOS.
+
 ## Registro 001 — Identificação do Android
 
 **Contexto:** tablet físico CCE T77 em funcionamento por meio de uma imagem Android alternativa da Positivo.

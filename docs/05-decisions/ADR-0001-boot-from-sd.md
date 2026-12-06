@@ -1,14 +1,18 @@
 # ADR-0001 — Utilizar cartão SD como mídia inicial de desenvolvimento
 
-- **Estado:** Aceita
+- **Identificador:** ADR-0001
+- **Título:** Utilizar cartão SD como mídia inicial de desenvolvimento
+- **Status:** aceita
 - **Data:** 2026-12-05
 - **Contexto:** o tablet físico CCE T77 já iniciou, a partir do cartão SD, uma imagem Android alternativa da Positivo identificada como YPY_AB7D, conforme teste realizado pelo responsável pelo projeto. O desenvolvimento do DiscOS exige ciclos frequentes de gravação e teste.
+- **Problema:** preservar o armazenamento interno enquanto o kernel e o root filesystem são desenvolvidos e testados.
+- **Alternativas consideradas:** inicialização direta no armazenamento interno; apenas análise estática; boot por SD.
 - **Decisão:** utilizar o cartão SD como mídia de desenvolvimento e inicialização do DiscOS. Preservar o armazenamento interno durante a fase inicial.
 - **Consequências positivas:**
   - reduz o risco de inutilizar a instalação Android existente;
   - permite testar imagens iterativamente;
   - separa o ambiente de desenvolvimento do armazenamento interno.
-- **Limitações:**
+- **Consequências negativas:**
   - a capacidade de iniciar Android pelo SD não garante que qualquer imagem Linux seja aceita;
   - o formato, o layout e os parâmetros de boot precisam corresponder ao mecanismo existente;
   - desempenho e confiabilidade dependerão do cartão utilizado.
@@ -17,3 +21,4 @@
   - não sobrescrever bootloader nem partições internas;
   - manter cópias e hashes dos artefatos originais;
   - exigir backup e plano de recuperação antes de qualquer alteração interna.
+  - **Evidências e referências:** registro de engenharia reversa 008 e processo de inicialização em `docs/02-architecture/boot-process.md`.

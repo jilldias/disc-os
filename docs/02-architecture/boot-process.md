@@ -2,6 +2,18 @@
 
 ## 1. Evidências disponíveis
 
+```mermaid
+sequenceDiagram
+  participant SD as Cartão SD
+  participant BL as U-Boot do firmware existente
+  participant K as Kernel ARM
+  participant R as Root filesystem
+  SD->>BL: Seleção pelo mecanismo já confirmado
+  BL->>K: Carrega uImage ou imagem compatível
+  K->>R: Monta o root filesystem previsto
+  R-->>K: Init e dispositivos essenciais
+```
+
 O pacote `DesbloqueioTabletInstitucional.rar` contém:
 - `images/u-boot-aml-ucl.bin`: binário de U-Boot Amlogic.
 - `images/bootenv.img`: imagem de ambiente de boot, 8192 bytes.
@@ -32,7 +44,7 @@ A imagem `images/uImage` foi identificada como U-Boot legacy uImage, arquitetura
 
 ## 3. Boot pelo cartão SD
 
-**Estado: confirmado pelo responsável pelo projeto.**
+**Classificação: Confirmado pelo responsável pelo projeto por teste realizado no dispositivo.**
 
 O tablet físico CCE T77 já iniciou, a partir do cartão SD, uma imagem Android alternativa da Positivo (YPY_AB7D). O DiscOS adotará o SD como mídia inicial de desenvolvimento e teste.
 

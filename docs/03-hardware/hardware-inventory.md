@@ -10,7 +10,7 @@
 | Modelo físico do tablet | CCE T77 | Identificação do aparelho fornecida pelo responsável pelo projeto | Confirmado |
 | Modelo reportado pelo Android alternativo | `YPY_AB7D` | `getprop ro.product.model` na imagem Positivo utilizada | Confirmado como metadado do firmware, não como modelo físico |
 | Fabricante reportado pelo Android alternativo | Positivo | `getprop` / `build.prop` da imagem utilizada | Confirmado como metadado do firmware, não como fabricante do tablet |
-| Plataforma | Amlogic `meson3` | `getprop ro.board.platform` | Confirmado |
+| Plataforma reportada pelo firmware alternativo | Amlogic `meson3` | `getprop ro.board.platform` | Confirmado para o firmware |
 | Identificação de hardware | `AMLOGIC MESON3 8726M SKT SH` | `/proc/cpuinfo` | Confirmado |
 | CPU | ARM Cortex-A9 | CPU part `0xc09`, ARM implementer `0x41` | Confirmado por identificação |
 | ABI Android | `armeabi-v7a` | `getprop ro.product.cpu.abi` | Confirmado |
@@ -18,7 +18,7 @@
 | Android da imagem alternativa | 4.0.4 | `getprop ro.build.version.release` durante a execução da imagem Positivo | Confirmado como versão do firmware utilizado |
 | Kernel | Linux 2.6.34 | `uname -a` | Confirmado |
 | Tela | 1024 × 600 | framebuffer e configuração do kernel | Confirmado |
-| GPU | Mali-400 | módulo `mali`, `ump` e bibliotecas Android | Indício forte/identificação do stack |
+| GPU | Mali-400 | módulo `mali`, `ump` e bibliotecas Android | Evidência indireta; compatibilidade do DiscOS não validada |
 
 ## Memória e armazenamento
 

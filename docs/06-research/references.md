@@ -21,8 +21,12 @@
 - U-Boot Documentation: https://docs.u-boot.org/
 - Linux framebuffer: https://docs.kernel.org/fb/
 - Linux input subsystem: https://docs.kernel.org/input/
+- ARM Architecture Reference and developer documentation: https://developer.arm.com/documentation
+- Código-fonte e documentação específicos do Amlogic MESON3: **referência a localizar e validar** antes de sustentação técnica.
 
 ## Política de referência
+
+Os artefatos listados nesta seção devem ser preservados em armazenamento controlado e registrados com SHA-256. Os arquivos físicos do pacote não estão, por si só, garantidos como presentes em uma cópia mínima do repositório de documentação.
 
 Para cada nova fonte, registrar:
 - título;

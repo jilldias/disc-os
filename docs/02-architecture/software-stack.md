@@ -7,7 +7,7 @@
 | Kernel | Linux | Versão/árvore para DiscOS ainda não escolhida |
 | Build system | Buildroot | Candidato recomendado para protótipo |
 | C library | A definir conforme Buildroot e compatibilidade | Pendente |
-| Init | BusyBox init ou systemd não recomendado inicialmente | Decisão pendente; BusyBox é opção leve |
+| Init | A definir | Decisão pendente; BusyBox init é uma opção a avaliar por consumo e adequação |
 | Console | getty/console Linux | Primeiro objetivo funcional |
 | Vídeo | framebuffer | Primeiro objetivo de vídeo |
 | GPU | Mali-400 | Aceleração não validada fora do Android |
@@ -20,6 +20,8 @@
 Buildroot é uma ferramenta para gerar toolchain, kernel (quando integrado), bootloader (quando suportado/configurado), pacotes e root filesystem para sistemas embarcados. No DiscOS, a primeira utilização será construir um root filesystem mínimo ARMv7 e registrar a configuração.
 
 Manual oficial: https://buildroot.org/downloads/manual/manual.html
+
+Buildroot permanece como candidato, não como decisão aceita. Qualquer aceite formal deve ser registrado em ADR após validação do ambiente de compilação e integração do kernel.
 
 ## Política de seleção
 

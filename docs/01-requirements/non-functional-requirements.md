@@ -15,6 +15,18 @@ Identificadores: `NFR` (Non-Functional Requirement).
 | NFR-009 | Usabilidade | Interface deve ser adequada a tela pequena e toque. | Avaliar após vídeo e touchscreen. |
 | NFR-010 | Confiabilidade | O sistema deve suportar ciclos repetidos de inicialização e desligamento. | Plano de testes de estabilidade. |
 
+## Rastreabilidade
+
+Os testes de aceitação correspondentes devem ser definidos antes da implementação de cada marco. Como referência:
+
+- NFR-001: T-003 e T-012.
+- NFR-002: T-001.
+- NFR-003: T-012 e medições de memória documentadas.
+- NFR-004 e NFR-005: revisão do procedimento de imagem SD e registros de ADR-0001.
+- NFR-006 a NFR-008: registros de build, decisões arquiteturais e matriz de periféricos.
+- NFR-009: T-007 e T-008.
+- NFR-010: T-012.
+
 ## Restrições conhecidas
 
 - CPU ARM Cortex-A9 / ARMv7.

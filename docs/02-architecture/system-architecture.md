@@ -2,6 +2,15 @@
 
 ## 1. Visão em camadas
 
+```mermaid
+flowchart TD
+  HW["Amlogic MESON3 / Cortex-A9"] --> K["Kernel Linux e drivers"]
+  K --> FS["Root filesystem mínimo"]
+  FS --> SYS["Bibliotecas e serviços essenciais"]
+  SYS --> APP["Aplicações DiscOS"]
+  K --> IN["evdev / framebuffer / rede"]
+```
+
 ```text
 Aplicações DiscOS
         |

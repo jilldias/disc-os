@@ -15,7 +15,23 @@ Os requisitos são identificados por `FR` (Functional Requirement).
 | FR-009 | O sistema deve permitir iniciar uma interface gráfica leve. | Média | Pendente |
 | FR-010 | O sistema deve oferecer um mecanismo de desligamento seguro. | Média | Pendente |
 | FR-011 | O sistema deve permitir registrar logs de inicialização e falhas. | Alta | Pendente |
-| FR-012 | O desenvolvimento inicial não deve exigir alterações no armazenamento interno. | Crítica | Regra de projeto |
+| FR-012 | O desenvolvimento inicial não deve exigir alterações no armazenamento interno. | Crítica | Decisão adotada |
+
+## Rastreabilidade mínima
+
+| Requisito | Arquitetura relacionada | Teste relacionado |
+|---|---|---|
+| FR-001, FR-002 | ADR-0001; processo de inicialização | T-001, T-002 |
+| FR-003 | Root filesystem e initramfs/rootfs | T-005 |
+| FR-004 | Console e mecanismo de init | T-006 |
+| FR-005 | Drivers de armazenamento e memória | T-003, T-004 |
+| FR-006 | Framebuffer Amlogic | T-007 |
+| FR-007 | Subsistema de entrada evdev | T-008 |
+| FR-008 | Pilha Wi-Fi e firmware | T-009 |
+| FR-009 | Pilha gráfica a validar | T-007 |
+| FR-010 | Política de init e desligamento | T-012 |
+| FR-011 | Registro de logs | T-002, T-012 |
+| FR-012 | ADR-0001 | revisão do procedimento e teste do cartão SD |
 
 ## Observações
 

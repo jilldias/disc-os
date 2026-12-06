@@ -1,14 +1,16 @@
 # Matriz de compatibilidade de periféricos
 
+O estado abaixo descreve o hardware ou os componentes vistos no firmware alternativo e a validação ainda necessária no DiscOS.
+
 | Componente | Evidência no Android/ROM | Primeiro teste no DiscOS | Estado |
 |---|---|---|---|
-| CPU ARMv7 Cortex-A9 | `/proc/cpuinfo`, ABI | Boot de kernel ARMv7 e identificação de CPU | Identificado |
-| RAM | `/proc/meminfo` | Conferir memória detectada pelo kernel | Identificada |
-| Armazenamento interno | `cardblkinand` e partições | Enumerar sem escrever | Identificado parcialmente |
-| Cartão SD | Boot Android alternativo realizado pelo usuário; config `CONFIG_SD_MMC` | Validar leitura pelo kernel DiscOS | Boot externo confirmado no Android; DiscOS pendente |
-| LCD/framebuffer | `mesonfb.0`, 1024×600 | Console framebuffer e padrão de teste | Evidência forte |
-| GPU Mali-400 | módulos e bibliotecas Android | Verificar driver e userspace compatíveis | Não validada no Linux |
-| Touch ELAN | `event2`, eventos físicos | `evtest`/leitura evdev | Evidência forte |
+| CPU ARMv7 Cortex-A9 | `/proc/cpuinfo`, ABI | Boot de kernel ARMv7 e identificação de CPU | Confirmado no firmware alternativo |
+| RAM | `/proc/meminfo` | Conferir memória detectada pelo kernel DiscOS | Confirmado no firmware alternativo; memória física total não determinada |
+| Armazenamento interno | `cardblkinand` e partições | Enumerar sem escrever | Evidência indireta; topologia física pendente |
+| Cartão SD | Boot Android alternativo confirmado pelo responsável; config `CONFIG_SD_MMC` | Validar leitura pelo kernel DiscOS | Boot externo confirmado no firmware alternativo; DiscOS pendente |
+| LCD/framebuffer | `mesonfb.0`, 1024×600 | Console framebuffer e padrão de teste | Evidência indireta no Android |
+| GPU Mali-400 | módulos e bibliotecas Android | Verificar driver e userspace compatíveis | Evidência indireta; não validada no DiscOS |
+| Touch ELAN | `event2`, eventos físicos | `evtest`/leitura evdev | Evidência indireta; teste no DiscOS pendente |
 | Touch IT7260 | `event1`, ranges reportados | Teste físico isolado | Pendente |
 | Acelerômetro | `kxtf9_accel` | Enumerar e ler eventos | Pendente |
 | Sensor de luz | `al3010_light_sensor` | Enumerar e ler valores | Pendente |

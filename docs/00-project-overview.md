@@ -14,7 +14,7 @@ O projeto tem caráter educacional e de engenharia reversa. Não se pressupõe c
 | Firmware Android alternativo utilizado | Positivo YPY (`YPY_AB7D`) |
 | Origem de `YPY_AB7D` | Propriedade reportada pela imagem Android alternativa; não é identificação do modelo físico CCE T77 |
 | Plataforma SoC | Amlogic Meson3 |
-| Identificação do chip/placa no kernel | `8726M` / `8726M3` aparece nos artefatos |
+| Identificação do chip/placa no kernel | `8726M` em `/proc/cpuinfo`; `8726m3` no ambiente U-Boot |
 | CPU | ARM Cortex-A9, ARMv7 |
 | ABI Android | `armeabi-v7a` |
 | Android observado na imagem alternativa | 4.0.4 |
@@ -23,6 +23,16 @@ O projeto tem caráter educacional e de engenharia reversa. Não se pressupõe c
 | Tela | 1024 × 600 |
 | GPU indicada | Mali-400 |
 | Inicialização por SD | Confirmada por teste do responsável pelo projeto |
+
+## 2.1 Classificação das afirmações
+
+| Classificação | Significado neste projeto |
+|---|---|
+| Confirmado | Observado diretamente no CCE T77 ou validado no firmware alternativo |
+| Evidência indireta | Indicada por configuração, artefato ou comportamento; ainda sem validação direta no DiscOS |
+| Hipótese | Explicação tecnicamente plausível, ainda não confirmada |
+| Pendente | Informação ou teste necessário |
+| Decisão | Escolha formalmente adotada para orientar o projeto |
 
 ## 3. Objetivos
 
