@@ -3,9 +3,9 @@
 ## Marco 0 — Especificação e engenharia reversa
 **Estado:** em andamento.
 
-- [x] Definir o dispositivo-alvo YPY_AB7D.
+- [x] Definir o dispositivo-alvo físico: tablet CCE T77.
 - [x] Confirmar boot Android alternativo pelo SD.
-- [x] Extrair propriedades do Android.
+- [x] Extrair propriedades do Android alternativo Positivo YPY_AB7D, mantendo-as separadas da identificação do hardware CCE T77.
 - [x] Identificar kernel 2.6.34.
 - [x] Extrair configuração do kernel.
 - [x] Analisar pacote de firmware e script instalador.

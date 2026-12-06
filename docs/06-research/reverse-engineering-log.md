@@ -2,9 +2,11 @@
 
 ## Registro 001 — Identificação do Android
 
-**Resultado:** modelo `YPY_AB7D`, Android 4.0.4, ABI `armeabi-v7a`, plataforma `meson3`, placa `f03ref_NX`.
+**Contexto:** tablet físico CCE T77 em funcionamento por meio de uma imagem Android alternativa da Positivo.
 
-**Evidências:** propriedades Android consultadas via ADB.
+**Resultado:** a imagem Android reporta modelo `YPY_AB7D`, Android 4.0.4, ABI `armeabi-v7a`, plataforma `meson3` e placa `f03ref_NX`.
+
+**Evidências:** propriedades Android consultadas via ADB. Esses identificadores descrevem o firmware/ambiente de software utilizado e não alteram a identificação do aparelho físico como CCE T77.
 
 ## Registro 002 — CPU, kernel e memória
 
@@ -35,6 +37,8 @@
 ## Registro 007 — Análise do pacote DesbloqueioTabletInstitucional.rar
 
 **Conteúdo identificado:** instalador shell, bootloader U-Boot Amlogic, ambiente de boot, kernel principal, kernels recovery, imagem de logo e arquivo `system.tar.gz`.
+
+**Contexto:** pacote de firmware Android alternativo Positivo YPY_AB7D utilizado no CCE T77.
 
 **Resultado importante:** `images/uImage` contém Linux 2.6.34, ARM, compilação `#2 PREEMPT Fri Jun 28 18:02:25 BRT 2013`, correspondente à identificação observada no tablet.
 

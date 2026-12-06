@@ -1,10 +1,10 @@
 # DiscOS
 
-Sistema operacional Linux experimental para o tablet CCE T77 / Positivo YPY_AB7D.
+Sistema operacional Linux experimental desenvolvido para o tablet físico CCE T77. A imagem Android Positivo YPY_AB7D foi utilizada apenas como firmware alternativo de referência para colocar o tablet em funcionamento; ela não identifica o fabricante nem o modelo físico do aparelho.
 
 ## Objetivo
 
-Investigar, documentar e desenvolver uma distribuição Linux adaptada ao hardware Amlogic Meson3 do tablet. O desenvolvimento começa pela mídia SD, preservando o armazenamento interno e a instalação Android existente.
+Investigar, documentar e desenvolver uma distribuição Linux adaptada ao hardware do tablet físico CCE T77, cuja plataforma observada é Amlogic Meson3. As informações de software Android registradas durante a execução da imagem alternativa Positivo YPY_AB7D devem ser tratadas como metadados desse firmware, não como identificação comercial do tablet. O desenvolvimento começa pela mídia SD, preservando o armazenamento interno e a instalação Android existente.
 
 ## Estado do projeto
 

@@ -2,7 +2,7 @@
 
 ## 1. Resumo
 
-DiscOS é um projeto experimental de sistema operacional baseado em Linux para o tablet CCE T77, identificado no Android como `YPY_AB7D`. O objetivo é estudar a plataforma, construir uma base Linux mínima e, progressivamente, habilitar os componentes necessários para uma experiência utilizável em tela sensível ao toque.
+DiscOS é um projeto experimental de sistema operacional baseado em Linux para o tablet físico CCE T77. Para colocar o aparelho em funcionamento e obter uma base de investigação, foi utilizada uma imagem Android alternativa da Positivo, identificada pelo próprio sistema como `YPY_AB7D`. Essa identificação pertence à imagem/firmware utilizado e não significa que o tablet CCE T77 seja um produto Positivo ou que os dois modelos sejam o mesmo aparelho. O objetivo é estudar o hardware do CCE T77, construir uma base Linux mínima e, progressivamente, habilitar os componentes necessários para uma experiência utilizável em tela sensível ao toque.
 
 O projeto tem caráter educacional e de engenharia reversa. Não se pressupõe compatibilidade automática com distribuições Linux modernas.
 
@@ -10,13 +10,14 @@ O projeto tem caráter educacional e de engenharia reversa. Não se pressupõe c
 
 | Campo | Informação |
 |---|---|
-| Identificação Android | `YPY_AB7D` |
-| Fabricante declarado | Positivo |
+| Modelo físico do dispositivo-alvo | CCE T77 |
+| Firmware Android alternativo utilizado | Positivo YPY (`YPY_AB7D`) |
+| Origem de `YPY_AB7D` | Propriedade reportada pela imagem Android alternativa; não é identificação do modelo físico CCE T77 |
 | Plataforma SoC | Amlogic Meson3 |
 | Identificação do chip/placa no kernel | `8726M` / `8726M3` aparece nos artefatos |
 | CPU | ARM Cortex-A9, ARMv7 |
 | ABI Android | `armeabi-v7a` |
-| Android observado | 4.0.4 |
+| Android observado na imagem alternativa | 4.0.4 |
 | Kernel observado | Linux 2.6.34 |
 | RAM reportada | 392.396 KiB (`/proc/meminfo`, aproximadamente 383 MiB) |
 | Tela | 1024 × 600 |
@@ -39,7 +40,7 @@ O projeto tem caráter educacional e de engenharia reversa. Não se pressupõe c
 - Atualizar ou regravar o bootloader sem plano de recuperação.
 - Prometer aceleração gráfica 3D antes de comprovar a compatibilidade da GPU.
 - Escolher navegador moderno antes de medir memória e desempenho.
-- Suportar outros modelos de tablet antes de estabilizar o alvo YPY_AB7D.
+- Suportar outros modelos de tablet antes de estabilizar o alvo físico CCE T77.
 
 ## 5. Estratégia de desenvolvimento
 

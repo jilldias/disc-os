@@ -2,16 +2,20 @@
 
 ## Identificação geral
 
+**Dispositivo físico-alvo:** tablet CCE T77. O Android Positivo YPY_AB7D foi utilizado como firmware alternativo para fazer o tablet funcionar e realizar a coleta inicial. Portanto, `YPY_AB7D` e o fabricante Positivo descrevem a imagem Android/ambiente de software utilizado, não a identidade comercial do hardware CCE T77.
+
+
 | Item | Valor | Evidência | Confiança |
 |---|---|---|---|
-| Modelo Android | YPY_AB7D | `getprop ro.product.model` | Confirmado |
-| Fabricante declarado | Positivo | `getprop` / `build.prop` | Confirmado como metadado |
+| Modelo físico do tablet | CCE T77 | Identificação do aparelho fornecida pelo responsável pelo projeto | Confirmado |
+| Modelo reportado pelo Android alternativo | `YPY_AB7D` | `getprop ro.product.model` na imagem Positivo utilizada | Confirmado como metadado do firmware, não como modelo físico |
+| Fabricante reportado pelo Android alternativo | Positivo | `getprop` / `build.prop` da imagem utilizada | Confirmado como metadado do firmware, não como fabricante do tablet |
 | Plataforma | Amlogic `meson3` | `getprop ro.board.platform` | Confirmado |
 | Identificação de hardware | `AMLOGIC MESON3 8726M SKT SH` | `/proc/cpuinfo` | Confirmado |
 | CPU | ARM Cortex-A9 | CPU part `0xc09`, ARM implementer `0x41` | Confirmado por identificação |
 | ABI Android | `armeabi-v7a` | `getprop ro.product.cpu.abi` | Confirmado |
 | RAM reportada | 392396 kB | `/proc/meminfo` | Confirmado |
-| Android | 4.0.4 | `getprop ro.build.version.release` | Confirmado |
+| Android da imagem alternativa | 4.0.4 | `getprop ro.build.version.release` durante a execução da imagem Positivo | Confirmado como versão do firmware utilizado |
 | Kernel | Linux 2.6.34 | `uname -a` | Confirmado |
 | Tela | 1024 × 600 | framebuffer e configuração do kernel | Confirmado |
 | GPU | Mali-400 | módulo `mali`, `ump` e bibliotecas Android | Indício forte/identificação do stack |

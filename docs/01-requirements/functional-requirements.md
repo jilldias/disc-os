@@ -4,7 +4,7 @@ Os requisitos são identificados por `FR` (Functional Requirement).
 
 | ID | Requisito | Prioridade | Estado |
 |---|---|---:|---|
-| FR-001 | O DiscOS deve inicializar no CCE T77 / YPY_AB7D. | Crítica | Pendente |
+| FR-001 | O DiscOS deve inicializar no tablet físico CCE T77. | Crítica | Pendente |
 | FR-002 | O primeiro método de inicialização deve utilizar cartão SD. | Crítica | Estratégia definida; DiscOS ainda não testado |
 | FR-003 | O sistema deve montar um root filesystem próprio. | Crítica | Pendente |
 | FR-004 | O sistema deve disponibilizar console para diagnóstico. | Alta | Pendente |

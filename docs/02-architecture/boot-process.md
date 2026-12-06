@@ -34,7 +34,7 @@ A imagem `images/uImage` foi identificada como U-Boot legacy uImage, arquitetura
 
 **Estado: confirmado pelo responsável pelo projeto.**
 
-O tablet já iniciou uma versão alternativa do Android a partir do cartão SD. O DiscOS adotará o SD como mídia inicial de desenvolvimento e teste.
+O tablet físico CCE T77 já iniciou, a partir do cartão SD, uma imagem Android alternativa da Positivo (YPY_AB7D). O DiscOS adotará o SD como mídia inicial de desenvolvimento e teste.
 
 Essa confirmação é uma evidência de capacidade do dispositivo, mas não define por si só:
 - o layout exato de partições usado pelo cartão;

@@ -2,7 +2,7 @@
 
 - **Estado:** Aceita
 - **Data:** 2026-12-05
-- **Contexto:** o tablet CCE T77 / Positivo YPY_AB7D já iniciou uma versão alternativa do Android a partir do cartão SD, conforme teste realizado pelo responsável pelo projeto. O desenvolvimento do DiscOS exige ciclos frequentes de gravação e teste.
+- **Contexto:** o tablet físico CCE T77 já iniciou, a partir do cartão SD, uma imagem Android alternativa da Positivo identificada como YPY_AB7D, conforme teste realizado pelo responsável pelo projeto. O desenvolvimento do DiscOS exige ciclos frequentes de gravação e teste.
 - **Decisão:** utilizar o cartão SD como mídia de desenvolvimento e inicialização do DiscOS. Preservar o armazenamento interno durante a fase inicial.
 - **Consequências positivas:**
   - reduz o risco de inutilizar a instalação Android existente;

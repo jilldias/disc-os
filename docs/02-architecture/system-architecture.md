@@ -20,7 +20,7 @@ RAM, eMMC/NAND, SD, LCD, touchscreen, Wi-Fi, áudio
 
 ## 2. Camada de hardware
 
-Plataforma observada: Amlogic Meson3 / família 8726M, CPU ARM Cortex-A9, arquitetura ARMv7. O Android reporta aproximadamente 383 MiB de RAM utilizável. A tela observada é 1024 × 600.
+Plataforma observada no tablet físico CCE T77: Amlogic Meson3 / família 8726M, CPU ARM Cortex-A9, arquitetura ARMv7. A coleta foi realizada com a imagem Android alternativa Positivo YPY_AB7D em execução; os identificadores comerciais dessa imagem não devem ser confundidos com o modelo físico. O ambiente reporta aproximadamente 383 MiB de RAM utilizável. A tela observada é 1024 × 600.
 
 ## 3. Bootloader
 
@@ -30,7 +30,7 @@ O responsável pelo projeto confirmou por teste que o tablet consegue iniciar um
 
 ## 4. Kernel
 
-O kernel de referência é Linux 2.6.34, compilado para ARMv7 e identificado no tablet e na imagem `images/uImage`. Ele contém adaptações para a plataforma Amlogic e drivers específicos.
+O kernel da imagem Android alternativa de referência é Linux 2.6.34, compilado para ARMv7 e identificado em execução no CCE T77 e na imagem `images/uImage`. Ele contém adaptações para a plataforma Amlogic e drivers específicos.
 
 Duas linhas de investigação permanecem abertas:
 - reutilizar/adaptar o kernel de fornecedor e seus drivers;
