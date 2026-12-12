@@ -4,7 +4,7 @@
 |---|---|---|
 | Arquitetura | ARMv7 / Cortex-A9 | Confirmada |
 | Bootloader | U-Boot Amlogic | Presente no pacote de firmware; detalhes do boot SD a documentar |
-| Kernel | Linux | Versão/árvore para DiscOS ainda não escolhida |
+| Kernel | Linux 2.6.34.14 | Árvore vendorizada selecionada em `kernel/amlogic-meson3-vendor/`; build ainda não realizado |
 | Build system | Buildroot | Candidato recomendado para protótipo |
 | C library | A definir conforme Buildroot e compatibilidade | Pendente |
 | Init | A definir | Decisão pendente; BusyBox init é uma opção a avaliar por consumo e adequação |

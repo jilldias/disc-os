@@ -1,0 +1,516 @@
+<6>[    0.000000] Initializing cgroup subsys cpu
+<5>[    0.000000] Linux version 2.6.34 (android@builder5) (gcc version 4.4.1 (Sourcery G++ Lite 2010q1-202) ) #2 PREEMPT Fri Jun 28 18:02:25 BRT 2013
+<4>[    0.000000] CPU: ARMv7 Processor [412fc094] revision 4 (ARMv7), cr=10c53c7f
+<4>[    0.000000] CPU: VIPT nonaliasing data cache, VIPT nonaliasing instruction cache
+<4>[    0.000000] Machine: AMLOGIC MESON3 8726M SKT SH
+<4>[    0.000000] Ignoring unrecognised tag 0x00000000
+<4>[    0.000000] Memory policy: ECC disabled, Data cache writeback
+<7>[    0.000000] On node 0 totalpages: 101376
+<7>[    0.000000] free_area_init_node: node 0, pgdat c0b3b824, node_mem_map c0c20000
+<7>[    0.000000]   Normal zone: 1022 pages used for memmap
+<7>[    0.000000]   Normal zone: 0 pages reserved
+<7>[    0.000000]   Normal zone: 100354 pages, LIFO batch:31
+<4>[    0.000000] BUG: mapping for 0x84000000 at 0xc4000000 overlaps vmalloc space
+<4>[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 100354
+<5>[    0.000000] Kernel command line: init=/init console=ttyS0,115200n8 nohlt a9_clk=600M clk81=192M hdmitx=vdacoff,powermode1,unplug_powerdown vmalloc=192m logo=osd1,0x84100000,lcd,full mem=512m board_config=AA09371302402185
+<4>[    0.000000] (CTS_DDR_CLK) = 504MHz
+<4>[    0.000000] (CTS_MALI_CLK) = 252MHz
+<4>[    0.000000] (CTS_A9_CLK) = 600MHz
+<4>[    0.000000] CLK81(from MSR_CLK_REG) = 192000000MHz, a9_clk(from args) = 192000000
+<4>[    0.000000] CLK81 is the same as args
+<4>[    0.000000] HDMI DEBUG: hdmitx_boot_para_setup [1344]hdmi: set init powermode 1
+<4>[    0.000000] osd1:1
+<4>[    0.000000] lcd:12
+<4>[    0.000000] full:2
+<4>[    0.000000] 
+<4>[    0.000000] board_config > read=(0xAA09371302402185)
+<4>[    0.000000] AA09371302402185)
+<4>[    0.000000] 
+<6>[    0.000000] PID hash table entries: 2048 (order: 1, 8192 bytes)
+<6>[    0.000000] Dentry cache hash table entries: 65536 (order: 6, 262144 bytes)
+<6>[    0.000000] Inode-cache hash table entries: 32768 (order: 5, 131072 bytes)
+<6>[    0.000000] Memory: 64MB 332MB = 396MB total
+<5>[    0.000000] Memory: 389516k/389516k available, 15988k reserved, 0K highmem
+<5>[    0.000000] Virtual kernel memory layout:
+<5>[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+<5>[    0.000000]     fixmap  : 0xfff00000 - 0xfffe0000   ( 896 kB)
+<5>[    0.000000]     DMA     : 0xffc00000 - 0xffe00000   (   2 MB)
+<5>[    0.000000]     vmalloc : 0xe0000000 - 0xfd000000   ( 464 MB)
+<5>[    0.000000]     lowmem  : 0xc0000000 - 0xdff00000   ( 511 MB)
+<5>[    0.000000]     modules : 0xbf000000 - 0xc0000000   (  16 MB)
+<5>[    0.000000]       .init : 0xc0008000 - 0xc02d8000   (2880 kB)
+<5>[    0.000000]       .text : 0xc02d8000 - 0xc0ae9024   (8261 kB)
+<5>[    0.000000]       .data : 0xc0aea000 - 0xc0b3be40   ( 328 kB)
+<6>[    0.000000] SLUB: Genslabs=11, HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+<6>[    0.000000] Hierarchical RCU implementation.
+<6>[    0.000000] NR_IRQS:128
+<4>[    0.000000] Console: colour dummy device 80x30
+<6>[    0.000000] console [ttyS0] enabled
+<6>[    0.229053] Calibrating delay loop... 983.04 BogoMIPS (lpj=4915200)
+<4>[    0.480212] Mount-cache hash table entries: 512
+<6>[    0.482248] Initializing cgroup subsys cpuacct
+<6>[    0.486150] Initializing cgroup subsys freezer
+<6>[    0.490661] CPU: Testing write buffer coherency: ok
+<6>[    0.499207] NET: Registered protocol family 16
+<6>[    0.500739] L2X0 cache controller enabled
+<4>[    0.560034] set gpio2.2 output(0)
+<4>[    0.560058] set gpio2.3 output(0)
+<4>[    1.581974] set gpio0.16 input
+<4>[    1.582013] set gpio0.14 input
+<4>[    1.582511] set gpio0.20 input
+<5>[    5.187303] USB PHY clock souce: XTAL input divided by 2
+<6>[    5.187344] register lm device 0
+<6>[    5.190349] register lm device 1
+<4>[    5.193523] set gpio2.9 output(0)
+<4>[    5.196808] chip version=e34c3110
+<4>[    5.200107] major number 0 for disp
+<4>[    5.203616] register tv module server ok 
+<4>[    5.207738] major number 0 for disp
+<4>[    5.211261] register tv module server ok 
+<4>[    5.215416] /mnt/u1003/android/sources/topazio/kernel/drivers/amlogic/i2c/aml_i2c.c : aml_i2c_init
+<4>[    5.224292] /mnt/u1003/android/sources/topazio/kernel/drivers/amlogic/i2c/aml_i2c.c : aml_i2c_probe
+<4>[    5.233275] master_no = 0, resource = c0af3eb8, maseter_regs=
+<6>[    5.239133] aml-i2c aml-i2c.0: add adapter aml_i2c_adap0(df834428)
+<6>[    5.245152] aml-i2c aml-i2c.0: aml i2c bus driver.
+<4>[    5.249951] /mnt/u1003/android/sources/topazio/kernel/drivers/amlogic/i2c/aml_i2c.c : aml_i2c_probe
+<4>[    5.258927] master_no = 1, resource = c0af3f28, maseter_regs=
+<6>[    5.264959] aml-i2c aml-i2c.1: add adapter aml_i2c_adap1(df834828)
+<6>[    5.270806] aml-i2c aml-i2c.1: aml i2c bus driver.
+<4>[    5.275607] /mnt/u1003/android/sources/topazio/kernel/drivers/amlogic/i2c/aml_i2c.c : aml_i2c_probe
+<4>[    5.284580] master_no = 2, resource = c0af3f98, maseter_regs=
+<6>[    5.290474] aml-i2c aml-i2c.2: add adapter aml_i2c_adap2(df834c28)
+<6>[    5.296436] aml-i2c aml-i2c.2: aml i2c bus driver.
+<4>[    5.316643] bio: create slab <bio-0> at 0
+<5>[    5.317187] SCSI subsystem initialized
+<6>[    5.318952] usbcore: registered new interface driver usbfs
+<6>[    5.324421] usbcore: registered new interface driver hub
+<6>[    5.329734] usbcore: registered new device driver usb
+<4>[    5.450226] (CTS_DDR_CLK) = 504MHz
+<6>[    5.619367] Advanced Linux Sound Architecture Driver Version 1.0.22.1.
+<6>[    5.620767] Bluetooth: Core ver 2.15
+<6>[    5.624091] NET: Registered protocol family 31
+<6>[    5.628316] Bluetooth: HCI device and connection manager initialized
+<6>[    5.634679] Bluetooth: HCI socket layer initialized
+<6>[    5.639701] cfg80211: Calling CRDA to update world regulatory domain
+<6>[    5.646123] Switching to clocksource Timer-E
+<6>[    5.650707] NET: Registered protocol family 2
+<6>[    5.654582] IP route cache hash table entries: 4096 (order: 2, 16384 bytes)
+<6>[    5.661949] TCP established hash table entries: 16384 (order: 5, 131072 bytes)
+<6>[    5.668792] TCP bind hash table entries: 16384 (order: 4, 65536 bytes)
+<6>[    5.675199] TCP: Hash tables configured (established 16384 bind 16384)
+<6>[    5.681547] TCP reno registered
+<6>[    5.684655] UDP hash table entries: 256 (order: 0, 4096 bytes)
+<6>[    5.690482] UDP-Lite hash table entries: 256 (order: 0, 4096 bytes)
+<6>[    5.696842] NET: Registered protocol family 1
+<6>[    5.701351] RPC: Registered udp transport module.
+<6>[    5.705710] RPC: Registered tcp transport module.
+<6>[    5.710426] RPC: Registered tcp NFSv4.1 backchannel transport module.
+<6>[    5.733789] ashmem: initialized
+<5>[    5.738799] VFS: Disk quotas dquot_6.5.2
+<4>[    5.739066] Dquot-cache hash table entries: 1024 (order 0, 4096 bytes)
+<6>[    5.746458] NTFS driver 2.1.29 [Flags: R/W].
+<7>[    5.748253] yaffs built Jun 28 2013 17:49:39 Installing. 
+<6>[    5.748299] fuse init (API version 7.13)
+<6>[    5.752286] msgmni has been set to 760
+<6>[    5.760206] alg: No test for stdrng (krng)
+<6>[    5.760303] io scheduler noop registered
+<6>[    5.763517] io scheduler deadline registered
+<6>[    5.768013] io scheduler cfq registered (default)
+<1>[    5.977696] device sys ATHR_GPSRESET = 234
+<6>[    5.981413] brd: module loaded
+<6>[    5.983346] loop: module loaded
+<6>[    5.983890] notify mcu -- boot
+<6>[    5.993340] shu_bid_create_dev_proc -- dev: 0, dev id: 1, create /proc/cfg_bid_dir/LCD_7_TM_TTL_1024x600 
+<6>[    5.997357] shu_bid_create_dev_proc -- dev: 1, dev id: 1, create /proc/cfg_bid_dir/TP_ELAN 
+<6>[    6.005751] shu_bid_create_dev_proc -- dev: 2, dev id: 3, create /proc/cfg_bid_dir/DDR_DRAM_NANYA_667M_S512M 
+<6>[    6.015582] shu_bid_create_dev_proc -- dev: 3, dev id: 7, create /proc/cfg_bid_dir/EMMC_MI_16G 
+<6>[    6.024240] shu_bid_create_dev_proc -- dev: 4, dev id: 1, create /proc/cfg_bid_dir/FRONT_CAMERA_OV7675_0d3M 
+<6>[    6.034034] shu_bid_create_dev_proc -- dev: 5, dev id: 3, create /proc/cfg_bid_dir/BACK_CAMERA_GT2005_2d0M 
+<6>[    6.043737] shu_bid_create_dev_proc -- dev: 6, dev id: 0, create /proc/cfg_bid_dir/GPS_NA 
+<6>[    6.051969] shu_bid_create_dev_proc -- dev: 7, dev id: 0, create /proc/cfg_bid_dir/VIBRATOR_NA 
+<6>[    6.060636] shu_bid_create_dev_proc -- dev: 8, dev id: 1, create /proc/cfg_bid_dir/LIGHT_LO_AL3010 
+<6>[    6.069636] shu_bid_create_dev_proc -- dev: 9, dev id: 1, create /proc/cfg_bid_dir/GSENSOR_KX_KXTF9 
+<6>[    6.078750] shu_bid_create_dev_proc -- dev: 10, dev id: 0, create /proc/cfg_bid_dir/GYRO_NA 
+<6>[    6.087155] shu_bid_create_dev_proc -- dev: 11, dev id: 0, create /proc/cfg_bid_dir/COMPASS_NA 
+<6>[    6.095822] shu_bid_create_dev_proc -- dev: 12, dev id: 1, create /proc/cfg_bid_dir/CODEC_AML_M3_DEFAULT 
+<6>[    6.105354] shu_bid_create_dev_proc -- dev: 13, dev id: 0, create /proc/cfg_bid_dir/WWLAN3G_NA 
+<6>[    6.114022] shu_bid_create_dev_proc -- dev: 14, dev id: 1, create /proc/cfg_bid_dir/HDMI_AML_M3_DEFAULT 
+<6>[    6.123468] shu_bid_create_dev_proc -- dev: 15, dev id: 2, create /proc/cfg_bid_dir/BT_LTON_BC401 
+<6>[    6.132396] shu_bid_create_dev_proc -- dev: 16, dev id: 1, create /proc/cfg_bid_dir/WIFI_RT_RTL8188 
+<6>[    6.141495] shu_bid_create_dev_proc -- dev: 17, dev id: 1, create /proc/cfg_bid_dir/MIC_ANALOG 
+<6>[    6.264682] kxtf9 1-000f: kxtf9_verify: WHO_AM_I(Chip ID) = 0x04, KXTI9 detect.
+<6>[    6.267869] input: kxtf9_accel as /devices/virtual/input/input0
+<6>[    6.272734] kxtf9 1-000f: kxtf9_probe: Registered /dev/kxtf9
+<6>[    6.278248] Some_optModule Init: Some option
+<6>[    6.283664] PPP generic driver version 2.4.2
+<6>[    6.287832] PPP MPPE Compression module registered
+<6>[    6.291272] NET: Registered protocol family 24
+<6>[    6.295684] PPPoL2TP kernel driver, V1.0
+<6>[    6.299543] tun: Universal TUN/TAP device driver, 1.6
+<6>[    6.304590] tun: (C) 1999-2004 Max Krasnyansky <maxk@qualcomm.com>
+<6>[    6.311186] usbcore: registered new interface driver asix
+<6>[    6.316138] usbcore: registered new interface driver cdc_ether
+<6>[    6.322009] usbcore: registered new interface driver smsc95xx
+<6>[    6.327662] usbcore: registered new interface driver net1080
+<6>[    6.333345] usbcore: registered new interface driver cdc_subset
+<6>[    6.339192] usbcore: registered new interface driver zaurus
+<6>[    6.344938] usbcore: registered new interface driver cdc_acm
+<6>[    6.350359] cdc_acm: v0.26:USB Abstract Control Model driver for USB modems and ISDN adapters
+<6>[    6.358821] Initializing USB Mass Storage driver...
+<6>[    6.363753] usbcore: registered new interface driver usb-storage
+<6>[    6.369653] USB Mass Storage support registered.
+<6>[    6.374403] usbcore: registered new interface driver usbserial
+<6>[    6.380089] USB Serial support registered for generic
+<6>[    6.385158] usbcore: registered new interface driver usbserial_generic
+<6>[    6.391598] usbserial: USB Serial Driver core
+<6>[    6.395949] USB Serial support registered for GSM modem (1-port)
+<6>[    6.401959] usbcore: registered new interface driver option
+<6>[    6.407440] option: v0.7.2:USB Driver for GSM modems
+<6>[    6.412743] mice: PS/2 mouse device common for all mice
+<6>[    6.418788] input: IT7260 as /devices/virtual/input/input1
+<6>[    6.423700] it7260 driver is on###############################################################
+<6>[    6.431742] [elan] elan_ktf2k_ts_init
+<6>[    6.630008] [elan] __fw_packet_handler: firmware version: 0x1602
+<6>[    6.630477] [elan] __fw_packet_handler: firmware ID: 0x030d
+<6>[    6.636008] [elan] __fw_packet_handler: x resolution: 1400, y resolution: 2560
+<6>[    6.643399] input: elan-touchscreen as /devices/virtual/input/input2
+<6>[    6.650263] elan-ktf2k 0-0015: [elan] Start touchscreen elan-touchscreen in interrupt mode
+<4>[    6.658039] [ELAN]misc_register finished!!
+<6>[    6.662352] i2c /dev entries driver
+<6>[    6.666146] Linux video capture interface: v2.00
+<6>[    6.669996] gt2005 1-003c: chip found @ 0x78 (aml_i2c_adap1)
+<4>[    6.675890] ******* enter itk early suspend register *******
+<6>[    6.681286] ov7675 1-0021: chip found @ 0x42 (aml_i2c_adap1)
+<4>[    6.800112] +++found a device_probe function, and run it..
+<4>[    6.840113] +++found a uninit function, and run it..
+<4>[    6.840463] ******* enter itk early suspend register *******
+<6>[    6.847183] device-mapper: ioctl: 4.17.0-ioctl (2010-03-05) initialised: dm-devel@redhat.com
+<6>[    6.855288] usbcore: registered new interface driver hiddev
+<6>[    6.859150] usbcore: registered new interface driver usbhid
+<6>[    6.864696] usbhid: USB HID core driver
+<6>[    6.869274] logger: created 64K log 'log_main'
+<6>[    6.873218] logger: created 256K log 'log_events'
+<6>[    6.877809] logger: created 64K log 'log_radio'
+<6>[    6.882370] logger: created 64K log 'log_system'
+<4>[    6.886719] set gpio2.14 output(0)
+<4>[    6.890045] set gpio2.14 output(1)
+<4>[    6.893589] +++al3010_probe 478
+<4>[    6.896547] +++ als3010 init cliental3010_probe 499
+<4>[    6.901432] +++al3010_init_client 362
+<3>[    6.905178] i2c i2c-1: [aml_i2c_xfer] error ret = -5 (-EIO) token 1, master_no(1) 300K addr 0x1c
+<3>[    6.913937] i2c i2c-1: [aml_i2c_xfer] error ret = -5 (-EIO) token 1, master_no(1) 300K addr 0x1c
+<3>[    6.922677] i2c i2c-1: [aml_i2c_xfer] error ret = -5 (-EIO) token 1, master_no(1) 300K addr 0x1c
+<4>[    6.931315] XHƒßà§‚ß ž‚ß,Ã‚ß,Á‚ß`HƒßÀ2€ß±À ¾‚ßstart init vout module 
+<4>[    6.938109] create  vout attribute ok 
+<4>[    6.941939] vout2_init_module enter
+<4>[    6.945367] start init vout2 module 
+<4>[    6.949009] create  vout2 attribute ok 
+<4>[    6.952933] ge2d_init
+<4>[    6.955149] ge2d_dev major:250
+<4>[    6.958702] ge2d start monitor
+<4>[    6.961530] osd_init
+<4>[    6.963591] [osd0] 0x84100000-0x845fffff
+<4>[    6.967549] Frame buffer memory assigned at phy:0x84100000, vir:0xe0800000, size=5120K
+<4>[    6.975364] ---------------clear framebuffer0 memory  
+<4>[    6.984847] [osd1] 0x84600000-0x846fffff
+<4>[    6.984911] Frame buffer memory assigned at phy:0x84600000, vir:0xe0200000, size=1024K
+<4>[    6.992359] init fbdev bpp is :32
+<4>[    6.996147] osd probe ok  
+<6>[    6.998565] enter aml_bl_probe
+<4>[    7.001637] ge2d workqueue monitor start
+<4>[    7.314555] UART_ttyS0:(irq = 90, address = 0xfd7004c0)
+<4>[    7.314596] UART_ttyS1:(irq = 26, address = 0xfd1084c0)
+<4>[    7.319434] UART_ttyS2:(irq = 75, address = 0xfd1084dc)
+<4>[    7.324694] UART_ttyS3:(irq = 93, address = 0xfd108700)
+<4>[    7.329826] Port 0 = IRQ 90
+<4>[    7.332622] Port 1 = IRQ 26
+<4>[    7.335372] Port 2 = IRQ 75
+<4>[    7.338145] Port 3 = IRQ 93
+<6>[    7.340936] dwc_otg: version 2.60a 22-NOV-2006
+<7>[    7.345374] dwc_otg lm0: start=0xfe040000
+<7>[    7.345383] dwc_otg lm0: core work at High speed.
+<7>[    7.345391] dwc_otg lm0: DMA config: BURST_SINGLE
+<7>[    7.760116] dwc_otg lm0: Working on port type = OTG
+<7>[    7.760128] dwc_otg lm0: Current port type: SLAVE
+<6>[    7.760157] DWC_otg: Using DMA mode
+<6>[    7.760175] dwc_otg lm0: DWC OTG Controller
+<6>[    7.762318] dwc_otg lm0: new USB bus registered, assigned bus number 1
+<6>[    7.768775] dwc_otg lm0: irq 30, io mem 0x00000000
+<6>[    7.774222] hub 1-0:1.0: USB hub found
+<6>[    7.777257] hub 1-0:1.0: 1 port detected
+<6>[    7.781442] DWC_otg: Shared Tx FIFO mode
+<7>[    7.785145] dwc_otg lm1: start=0xfe0c0000
+<7>[    7.785155] dwc_otg lm1: core work at High speed.
+<7>[    7.785163] dwc_otg lm1: DMA config: BURST_SINGLE
+<7>[    8.200116] dwc_otg lm1: Working on port type = HOST
+<6>[    8.200136] DWC_otg: Using DMA mode
+<6>[    8.200154] dwc_otg lm1: DWC OTG Controller
+<6>[    8.202271] dwc_otg lm1: new USB bus registered, assigned bus number 2
+<6>[    8.208754] dwc_otg lm1: irq 31, io mem 0x00000000
+<6>[    8.213552] DWC_otg: Init: Port Power? op_state=1
+<6>[    8.218176] DWC_otg: Init: Power Port (0)
+<6>[    8.222851] hub 2-0:1.0: USB hub found
+<6>[    8.225904] hub 2-0:1.0: 1 port detected
+<4>[    8.230159] Amlogic A/V streaming port init
+<4>[    8.236242] regist mpeg12 codec profile
+<4>[    8.237806] regist mpeg4 codec profile
+<4>[    8.241541] amvdec_vc1 module init
+<4>[    8.244925] regist vc1 codec profile
+<4>[    8.248422] amvdec_h264 module init
+<4>[    8.251965] regist h264 codec profile
+<4>[    8.255529] amvdec_h264mvc module init
+<4>[    8.259332] regist mjpeg codec profile
+<4>[    8.263001] amvdec_real module init
+<4>[    8.266493] regist real codec profile
+<6>[    8.271791] SARADC Driver init.
+<6>[    8.273381] ADC Keypad Driver init.
+<6>[    8.276713] chan #4 used for ADC key
+<6>[    8.280287] menu key(139) registed.
+<6>[    8.283696] vol- key(114) registed.
+<6>[    8.287162] vol+ key(115) registed.
+<6>[    8.290646] home key(102) registed.
+<6>[    8.294096] camera key(212) registed.
+<6>[    8.297905] input: adc_keypad as /devices/platform/m1-adckp.0/input/input3
+<4>[    8.304983] adc keypad register input device completed.
+<4>[    8.309880] adc keypad major:247
+<6>[    8.313628] Key input Driver init.
+<6>[    8.316605] Key 116 registed.
+<6>[    8.319666] input: key_input as /devices/platform/m1-keyinput.0/input/input4
+<4>[    8.326949] Key input register input device completed.
+<4>[    8.331754] <FIQ>:Deinterlace: Init 100us T
+<4>[    8.331761] 0
+<4>[    8.337446] key_input major:244
+<4>[    8.341442] Memory Card media Major: 253
+<4>[    8.344624] card max_req_size is 128K 
+<4>[    8.348610] inand start probe
+<4>[    8.522905] inand probe ok
+<4>[    8.523102] card creat process sucessful
+<6>[    8.524111] [dsp]DSP start addr 0xc4000000
+<6>[    8.528089] [dsp]register dsp to char divece(232)
+<4>[    8.537677] DSP pcmenc stream buffer to [0x9e001000-0x9e201000]
+<6>[    8.538609] amlogic audio dsp pcmenc device init!
+<6>[    8.543831] amlogic audio spdif interface device init!
+<4>[    8.550505] DSP log stream buffer to [0x9f380000-0x9f3fffe0]
+<6>[    8.554035] amlogic audio dsp log device init!
+<6>[    8.559222] using rtc device, aml_rtc, for alarms
+<6>[    8.563060] aml_rtc aml_rtc: rtc core: registered aml_rtc as rtc0
+<6>[    8.569881] WDT driver for Amlogic platform initialising.
+<4>[    8.574788] aml_wdt name is aml_wdt 
+<6>[    8.578536] aml watch dog init
+<4>[    8.581608] amlogic power supply init
+<6>[    8.584859] act8xxx_pmu_init
+<6>[    8.587689] act8xxx_probe
+<4>[    8.590767] act8xxx: driver initialized ok
+<6>[    8.594426] act8xxx_i2c_probe
+<6>[    8.597305] ACT8xxx-PMU 2-005b: support ver. 0.1.0 enabled
+<4>[    8.602846] gpio dev major number:238
+<4>[    8.607175] create gpio device success
+<4>[    8.610363] amvdec_viuin module init
+<4>[    8.613947] amvdec_viuin probe start.
+<4>[    8.617390] amvdec_viuin probe end.
+<4>[    8.620929] amvdec_656in module init
+<4>[    8.624440] amvdec_656in probe start.
+<4>[    8.628048] amvdec_656in probe end.
+<6>[    8.632093]  vdin[0] memory start addr is 86700000, mem_size is 2000000 . 
+<6>[    8.638363] vdin0: flags:0x0
+<6>[    8.641414] vdin: driver initialized ok
+<4>[    8.646019] HDMI DEBUG: amhdmitx_init [1216]HDMI DEBUG: amhdmitx_probe [1075]amlogic rfkill init
+<4>[    8.653904] HDMI DEBUG: hdmi_hw_init [1140]
+<4>[    8.660260] Hdmi phy suspend
+<4>[    8.660818] HDMI DEBUG: hdmi_task_handle [837]
+<6>[    8.710256] BT_RADIO going: on
+<6>[    8.710274] BCM_BT: going ON
+<6>[    8.770164] usb 2-1: new high speed USB device using dwc_otg and address 2
+<4>[    8.771627] amlogic 3G supply init !!!!!!!!!!!!########### 
+<4>[    8.777114]  aml_modem_probe !!!!!!!!!!! #################  
+<6>[    8.782968] Bluetooth: Broadcom Blutonium firmware driver ver 1.2
+<6>[    8.788829] usbcore: registered new interface driver bcm203x
+<6>[    8.794537] Bluetooth: Generic Bluetooth USB driver ver 0.6
+<6>[    8.799996] usbcore: registered new interface driver btusb
+<6>[    8.850982] android_usb gadget: Mass Storage Function, version: 2009/09/11
+<6>[    8.852301] android_usb gadget: Number of LUNs=2
+<6>[    8.856895]  lun0: LUN: removable file: (no medium)
+<6>[    8.861794]  lun1: LUN: removable file: (no medium)
+<6>[    8.867078] android_usb gadget: android_usb ready
+<4>[    8.871897] No device for DAI aml-dai0
+<4>[    8.875045] ***Entered /mnt/u1003/android/sources/topazio/kernel/sound/soc/aml/aml_m3.c:aml_m3_audio_probe
+<4>[    8.885181] ***Entered /mnt/u1003/android/sources/topazio/kernel/sound/soc/aml/aml_m3_codec.c:aml_m3_register
+<6>[    9.032775] hub 2-1:1.0: USB hub found
+<6>[    9.033198] hub 2-1:1.0: 4 ports detected
+<4>[    9.210656] aml-pcm 0:preallocate_dma_buffer: area=ffc22000, addr=9e500000, size=65536
+<4>[    9.213288] aml-pcm 1:preallocate_dma_buffer: area=ffc43000, addr=9f160000, size=65536
+<6>[    9.220956] asoc: AML-M3 <-> aml-dai0 mapping ok
+<4>[    9.225598] ***Entered /mnt/u1003/android/sources/topazio/kernel/sound/soc/aml/aml_m3.c:aml_m3_codec_init:
+<3>[    9.235212] dapm: AML_M3_CODEC: configuring unknown pin LINPUT1
+<3>[    9.241161] dapm: AML_M3_CODEC: configuring unknown pin RINPUT1
+<3>[    9.246910] dapm: AML_M3_CODEC: configuring unknown pin HP MIC
+<3>[    9.252735] dapm: AML_M3_CODEC: configuring unknown pin FM IN
+<6>[    9.258720] input: AML-M3 hp_switch as /devices/platform/soc-audio/sound/card0/input5
+<6>[    9.268511] ALSA device list:
+<6>[    9.269184]   #0: AML-M3 (AML_M3_CODEC)
+<4>[    9.273437] GACT probability NOT on
+<4>[    9.276461] Mirror/redirect action on
+<4>[    9.280142] u32 classifier
+<4>[    9.282786]     Actions configured 
+<4>[    9.286255] Netfilter messages via NETLINK v0.30.
+<4>[    9.290991] nf_conntrack version 0.5.0 (6086 buckets, 24344 max)
+<4>[    9.297432] CONFIG_NF_CT_ACCT is deprecated and will be removed soon. Please use
+<4>[    9.304436] nf_conntrack.acct=1 kernel parameter, acct=1 nf_conntrack module option or
+<4>[    9.312186] sysctl net.netfilter.nf_conntrack_acct=1 to enable it.
+<4>[    9.318824] ctnetlink v0.93: registering with nfnetlink.
+<6>[    9.323804] xt_time: kernel timezone is -0000
+<6>[    9.329616] ip_tables: (C) 2000-2006 Netfilter Core Team
+<6>[    9.333475] arp_tables: (C) 2002 David S. Miller
+<6>[    9.337867] TCP cubic registered
+<6>[    9.341840] NET: Registered protocol family 10
+<6>[    9.347116] lo: Disabled Privacy Extensions
+<6>[    9.350891] Mobile IPv6
+<6>[    9.352039] IPv6 over IPv4 tunneling driver
+<6>[    9.357333] sit0: Disabled Privacy Extensions
+<6>[    9.362745] ip6tnl0: Disabled Privacy Extensions
+<6>[    9.366009] NET: Registered protocol family 17
+<6>[    9.369587] NET: Registered protocol family 15
+<6>[    9.374042] Bluetooth: L2CAP ver 2.14
+<6>[    9.377599] Bluetooth: L2CAP socket layer initialized
+<6>[    9.382694] Bluetooth: SCO (Voice Link) ver 0.6
+<6>[    9.387134] Bluetooth: SCO socket layer initialized
+<6>[    9.392372] Bluetooth: RFCOMM TTY layer initialized
+<6>[    9.396897] Bluetooth: RFCOMM socket layer initialized
+<6>[    9.402025] Bluetooth: RFCOMM ver 1.11
+<6>[    9.405683] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+<6>[    9.410988] Bluetooth: BNEP filters: protocol multicast
+<6>[    9.416169] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+<6>[    9.422313] lib80211: common routines for IEEE802.11 drivers
+<7>[    9.427697] lib80211_crypt: registered algorithm 'NULL'
+<6>[    9.427772] enter meson_pm_probe!
+<6>[    9.431051] meson_pm_probe done 0x0 200!
+<6>[    9.434943] VFP support v0.3: implementor 41 architecture 3 part 30 variant 9 rev 4
+<4>[    9.443750] registered taskstats version 1
+<6>[    9.447799] aml_rtc aml_rtc: setting system clock to 2026-12-11 21:53:02 UTC (1797025982)
+<4>[    9.454998] Build the dev/console in kernel mode.
+<6>[    9.459557] init_post.
+<6>[    9.462203] Freeing init memory: 2880K
+<6>[    9.466280]  cardblkinand:
+<6>[    9.468192] run_init_process /init.
+<4>[    9.473505]  unknown partition table
+<4>[    9.475650] [cardblkinand]           bootloader  offset 0x000000000000, len 0x000000060000 
+<4>[    9.497270] [cardblkinand]       bootloader_env  offset 0x000000060000, len 0x000000002000 
+<4>[    9.500353] [cardblkinand]                 logo  offset 0x000000100000, len 0x000000500000 
+<4>[    9.518797] [cardblkinand]             aml_logo  offset 0x000000600000, len 0x000000500000 
+<4>[    9.521803] [cardblkinand]             recovery  offset 0x000000b00000, len 0x000000500000 
+<4>[    9.540575] [cardblkinand]                 boot  offset 0x000001000000, len 0x000000500000 
+<6>[    9.543430] usb 2-1.4: new full speed USB device using dwc_otg and address 3
+<4>[    9.550843] [cardblkinand]               system  offset 0x000001500000, len 0x000025800000 
+<4>[    9.558845] [cardblkinand]                cache  offset 0x000026d00000, len 0x000014000000 
+<4>[    9.587611] [cardblkinand]             userdata  offset 0x00003ad00000, len 0x000040000000 
+<4>[    9.590979] [cardblkinand]                media  offset 0x00007ad00000, len 0x000329300000 
+<4>[    9.609025] monitor : INSERT
+<4>[    9.724476] init timer
+<3>[    9.934192] init: cannot open '/initlogo.rle'
+<6>[   10.153102] EXT4-fs (cardblkinand7): mounted filesystem without journal
+<6>[   14.833343] EXT4-fs (cardblkinand8): mounted filesystem with ordered data mode
+<3>[   15.670586] init: Cannot find ubootenv device: ubootenv
+<4>[   15.671924] unknow command!
+<6>[   15.677598] CPUFREQ: Per core conservative sysfs interface is deprecated - freq_step
+<6>[   15.681071] BT_RADIO going: off
+<6>[   15.683875] BCM_BT: going OFF
+<7>[   15.720107] no date transfer occure in 6s
+<4>[   15.776275] UMP: UMP device driver  loaded
+<6>[   15.794712] usb 2-1.4: USB disconnect, address 3
+<4>[   15.794873] del timer
+<4>[   15.811834] Mali<2>: 
+<4>[   15.811855] Mali<2>: Inserting Mali v14 device driver. 
+<4>[   15.813760] Mali<2>: Compiled: Jun 28 2013, time: 17:50:15.
+<4>[   15.819305] Mali<2>: Driver revision: 
+<4>[   15.876900] mali_meson_poweron: Interrupt received.
+<4>[   15.934188] Mali<2>: Memory system initializing
+<4>[   15.934222] Mali<2>: Mali OS memory allocator created with max allocation size of 0x14800000 bytes, cpu_usage_adjust 0x00000000
+<4>[   15.944661] Mali<2>: Memory Validator 'Framebuffer' installed for Mali physical address base=0x84000000, size=0x06000000
+<4>[   15.955710] Mali<2>: Mali PP: Creating Mali PP core: Mali-400 PP
+<4>[   15.961594] Mali<2>: Mali PP: Base address of PP core: 0xd0068000
+<4>[   15.967569] Mali<2>: Found Mali GPU Mali-400 MP r1p0
+<4>[   15.973324] Mali<2>: Mali L2 cache: Creating Mali L2 cache: Mali-400 L2 cache
+<4>[   15.979568] Mali<2>: Mali MMU: Creating Mali MMU: Mali-400 MMU for GP
+<4>[   15.985988] Mali<2>: Mali GP: Creating Mali GP core: Mali-400 GP
+<4>[   15.992108] Mali<2>: Mali MMU: Creating Mali MMU: Mali-400 MMU for PP
+<4>[   15.998366] Mali<2>: Mali PP: Creating Mali PP core: Mali-400 PP
+<4>[   16.004324] Mali<2>: Mali PP: Base address of PP core: 0xd0068000
+<4>[   16.011824] Mali: Mali device driver loaded
+<3>[   16.650388] init: cannot find '/system/bin/memsicd', disabling 'memsicd'
+<3>[   16.657384] android_usb: already disabled
+<6>[   16.657825] adb_bind_config
+<3>[   16.686051] init: cannot execve('/system/etc/install-recovery.sh'): Permission denied
+<6>[   16.695475] warning: `adbd' uses 32-bit capabilities (legacy support in use)
+<6>[   16.699668] adb_open
+<6>[   16.874868] android_work: sent uevent USB_STATE=CONNECTED
+<6>[   17.001079] android_usb gadget: high speed config #1: android
+<6>[   17.006594] adjust_gadget_wake_lock lock
+<6>[   17.006697] android_work: sent uevent USB_STATE=CONFIGURED
+<4>[   17.095112] tvmode set to panel
+<4>[   17.095121] 
+<4>[   17.095150] don't set the same mode as current.
+<4>[   17.099062] osd0=>x:0 ,y:0,w:1024,h:600
+<4>[   17.099067]  osd1=> x:0,y:0,w:18,h:18 
+<4>[   17.236997] LINEOUTR:connect=1
+<4>[   17.237022] LINEOUTL:connect=1
+<4>[   17.237584] HP_R:connect=1
+<4>[   17.240741] HP_L:connect=1
+<4>[   17.266022] LINEINR:connect=1
+<4>[   17.266055] LINEINL:connect=1
+<4>[   17.266442] SPEAKER:connect=1
+<4>[   18.727150] Mali<2>: Session starting
+<4>[   19.035011] not deep sleep..........
+<4>[   19.148275] Mali<2>: Session starting
+<4>[   19.745817] ov7675_open 
+<4>[   19.800250] +++found a init function, and run it..
+<4>[   19.800296]  ov7675_open  start to init 
+<4>[   19.800301]  OV7675_write_regs success in initial OV7675.
+<4>[   19.931487] ov7675_close 
+<4>[   19.970147] +++found a uninit function, and run it..
+<4>[   19.970373] gt2005_open 
+<4>[   20.030150] +++found a init function, and run it..
+<4>[   20.030194]  gt2005_open  start to init 
+<4>[   20.030199]  GT2005_write_regs success in initial GT2005.
+<4>[   20.180169] +++found a uninit function, and run it..
+<4>[   20.288081] ***Entered /mnt/u1003/android/sources/topazio/kernel/sound/soc/aml/aml_dai.c:aml_dai_hw_params
+<4>[   20.292370] iec958 mode PCM16
+<4>[   20.295146] IEC958 16bit
+<4>[   20.297662] HDMI: aout notify rate 48000
+<4>[   20.301643] HDMI: aout notify format PCM
+<4>[   20.532778] not deep sleep..........
+<4>[   21.920565] JBD: barrier-based sync failed on cardblkinand8-8 - disabling barriers
+<4>[   26.020201] Headphone unpluged
+<4>[   32.528407] set gpio2.14 output(1)
+<4>[   32.684615] video clone try be changed to 0 by WindowManagerPo
+<4>[   32.685648] vfm_map_store:rm default_ext
+<4>[   32.689589] vfm_map_store:add default_ext vdin vm amvideo
+<6>[   33.377928] acc_open
+<6>[   33.377966] acc_release
+<6>[   33.690707] usb 2-1.3: new high speed USB device using dwc_otg and address 4
+<4>[   33.836448] set gpio2.14 output(1)
+<4>[   33.842626] DSP Debug Flag: 0
+<4>[   33.845016] set gpio2.14 output(0)
+<4>[   33.860208] set gpio2.14 output(1)
+<4>[   33.881630] set gpio2.14 output(0)
+<4>[   33.920220] set gpio2.14 output(1)
+<4>[   33.958066] tvmode set to panel
+<4>[   33.958074] 
+<4>[   33.958098] don't set the same mode as current.
+<4>[   33.962172] osd0=>x:0 ,y:0,w:1024,h:600
+<4>[   33.962177]  osd1=> x:0,y:0,w:18,h:18 
+<4>[   35.249110] Mali<2>: Session starting
+<6>[   39.173533] usbcore: registered new interface driver rtl8192cu
+<6>[   42.886722] ADDRCONF(NETDEV_UP): wlan0: link is not ready
+<4>[   43.421428] Mali<2>: Session starting
+<4>[   45.621085] Mali<2>: Session starting
+<4>[   46.649067] Mali<2>: Session has ended
+<4>[   52.266060] not deep sleep..........
+<4>[   56.570006] not deep sleep..........
+<4>[   57.993997] not deep sleep..........
+<4>[   62.411854] not deep sleep..........
+<4>[   68.147804] not deep sleep..........
+<4>[  127.032180] not deep sleep..........
+<4>[  187.021906] not deep sleep..........
+<4>[  247.009589] not deep sleep..........
+<4>[  307.019849] not deep sleep..........
+<4>[  336.079092] not deep sleep..........

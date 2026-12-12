@@ -40,13 +40,11 @@ Opções relevantes observadas:
 
 `CONFIG_INITRAMFS_SOURCE` aponta para um caminho de build interno do fabricante, não disponível no tablet como árvore de código-fonte.
 
-## Módulos extraídos
+## Módulos referenciados
 
-- `mali.ko`
-- `ump.ko`
-- `8192cu.ko`
+Os nomes `mali.ko`, `ump.ko` e `8192cu.ko` foram identificados em registros do projeto. Eles não foram encontrados como arquivos separados no repositório nesta reorganização. Possíveis cópias podem existir dentro de artefatos compactados ou do sistema Android, mas isso deve ser confirmado antes de declarar um módulo disponível.
 
-A extração não implica que possam ser carregados por outro kernel. Módulos Linux dependem da versão, configuração, símbolos exportados e ABI interna do kernel.
+A presença de um módulo não implica que possa ser carregado por outro kernel. Módulos Linux dependem da versão, configuração, símbolos exportados e ABI interna do kernel.
 
 ## Implicações
 
@@ -61,10 +59,7 @@ O kernel 2.6.34 contém suporte específico ao SoC e aos periféricos, mas é an
 Guardar sem modificar:
 - `reverse-engineering/original/kernel-config.gz`
 - `reverse-engineering/original/kernel-config`
-- `reverse-engineering/original/uImage`
-- `reverse-engineering/original/uImage_recovery`
-- `reverse-engineering/original/mali.ko`
-- `reverse-engineering/original/ump.ko`
-- `reverse-engineering/original/8192cu.ko`
+- `reverse-engineering/original/images/uImage`
+- `reverse-engineering/original/images/uImage_recovery`
 
 Registrar SHA-256 de cada artefato em `reverse-engineering-log.md`.
